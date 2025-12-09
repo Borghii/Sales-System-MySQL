@@ -5,64 +5,69 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="596.0" prefWidth="580.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.borghisales.salessysten.controllers.GenerateSaleController">
+<AnchorPane prefHeight="596.0" prefWidth="580.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.borghisales.salessysten.controllers.GenerateSaleController">
    <AnchorPane prefHeight="596.0" prefWidth="590.0">
-      <Label layoutX="216.0" layoutY="11.0" prefHeight="39.0" prefWidth="279.0" text="POINT OF SALE &quot;BORGHI SYSTEM&quot;" underline="true">
-         <font>
-            <Font name="System Bold" size="17.0" />
-         </font>
-      </Label>
-      <ImageView fitHeight="111.0" fitWidth="117.0" layoutX="50.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
-         <Image url="@../../../../images/img_1.png" />
+       <Label alignment="CENTER" layoutY="11.0" prefHeight="40.0" prefWidth="590" text="PUNTO DE VENTA &quot;MOO-OSORNO&quot;" underline="true">
+           <font>
+               <Font name="System Bold" size="17.0" />
+           </font>
+       </Label>
+       <ImageView fitHeight="111.0" fitWidth="117.0" layoutX="20.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+           <Image url="@../../../../images/img_1.png" />
       </ImageView>
-      <Separator layoutX="6.0" layoutY="135.0" prefHeight="16.0" prefWidth="584.0" />
-      <Label layoutX="234.0" layoutY="43.0" prefHeight="21.0" prefWidth="244.0" text="SALE OF TECHNOLOGY PRODUCTS">
-         <font>
-            <Font size="15.0" />
-         </font>
-      </Label>
-      <Label layoutX="300.0" layoutY="66.0" prefHeight="17.0" prefWidth="94.0" text="TEL: 8383-03939" />
-      <Label layoutX="258.0" layoutY="104.0" prefHeight="17.0" prefWidth="137.0" text="SERIAL NR:">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </Label>
+       <Separator layoutX="6.0" layoutY="135.0" prefHeight="16.0" prefWidth="584.0" />
+       <Label alignment="CENTER" layoutY="43.0" prefHeight="21.0" prefWidth="590" text="VENTA DE PRODUCTOS TECNOLÓGICOS">
+           <font>
+               <Font size="15.0" />
+           </font>
+       </Label>
+       <Label alignment="CENTER" layoutY="66.0" prefHeight="17.0" prefWidth="590" text="TEL: 99 99 12 34 56" />
+       <Label layoutX="210" layoutY="104.0" prefHeight="17.0" prefWidth="137.0" text="No. Serial:">
+           <font>
+               <Font size="14.0" />
+           </font>
+       </Label>
       <TextField fx:id="serial" editable="false" layoutX="336.0" layoutY="101.0" prefHeight="16.0" prefWidth="117.0" />
       <TextField fx:id="codCustomer" layoutX="125.0" layoutY="166.0" prefHeight="25.0" prefWidth="117.0" />
       <TextField fx:id="codProduct" layoutX="124.0" layoutY="200.0" prefHeight="25.0" prefWidth="117.0" />
-      <TextField fx:id="price" layoutX="125.0" layoutY="234.0" prefHeight="25.0" prefWidth="117.0" />
-      <TextField fx:id="customerName" editable="false" layoutX="416.0" layoutY="166.0" prefHeight="25.0" prefWidth="148.0" />
-      <TextField fx:id="productName" editable="false" layoutX="416.0" layoutY="199.0" prefHeight="25.0" prefWidth="148.0" />
-      <TextField fx:id="stock" editable="false" layoutX="415.0" layoutY="234.0" prefHeight="25.0" prefWidth="148.0" />
-      <TextField fx:id="seller" editable="false" layoutX="415.0" layoutY="269.0" prefHeight="25.0" prefWidth="148.0" />
+      <TextField fx:id="price" editable="false" layoutX="125.0" layoutY="234.0" prefHeight="25.0" prefWidth="117.0" />
+      <TextField fx:id="customerName" editable="false" layoutX="438.0" layoutY="166.0" prefHeight="25.0" prefWidth="126.0" />
+      <TextField fx:id="productName" editable="false" layoutX="438.0" layoutY="199.0" prefHeight="25.0" prefWidth="126.0" />
+      <TextField fx:id="stock" editable="false" layoutX="437.0" layoutY="234.0" prefHeight="25.0" prefWidth="126.0" />
+      <TextField fx:id="seller" editable="false" layoutX="437.0" layoutY="269.0" prefHeight="25.0" prefWidth="126.0" />
       <Spinner fx:id="quantity" layoutX="125.0" layoutY="269.0" prefHeight="21.0" prefWidth="117.0" />
-      <Button layoutX="250.0" layoutY="166.0" mnemonicParsing="false" onAction="#searchCustomer" prefHeight="25.0" prefWidth="80.0" text="SEARCH" />
-      <Button layoutX="250.0" layoutY="200.0" mnemonicParsing="false" onAction="#searchProduct" prefHeight="25.0" prefWidth="80.0" text="SEARCH" />
-      <Button layoutX="250.0" layoutY="234.0" mnemonicParsing="false" onAction="#addShoppingCart" prefHeight="25.0" prefWidth="80.0" text="ADD" />
-      <Separator layoutX="-2.0" layoutY="318.0" prefHeight="16.0" prefWidth="590.0" />
-      <TableView fx:id="tableSale" layoutX="12.0" layoutY="335.0" prefHeight="208.0" prefWidth="568.0">
+      <Button layoutX="250.0" layoutY="166.0" mnemonicParsing="false" onAction="#searchCustomer" prefHeight="25.0" prefWidth="80.0" text="BUSCAR" />
+      <Button layoutX="250.0" layoutY="200.0" mnemonicParsing="false" onAction="#searchProduct" prefHeight="25.0" prefWidth="80.0" text="BUSCAR" />
+      <Button layoutX="250.0" layoutY="234.0" mnemonicParsing="false" onAction="#addShoppingCart" prefHeight="25.0" prefWidth="80.0" text="AGREGAR" />
+      <Separator layoutX="-5.0" layoutY="298.0" prefHeight="16.0" prefWidth="590.0" />
+      <TableView fx:id="tableSale" layoutX="12.0" layoutY="317.0" prefHeight="200.0" prefWidth="567.0">
          <columns>
-            <TableColumn fx:id="colNro" prefWidth="71.0" sortable="false" style="-fx-alignment: CENTER;" text="NR" />
-            <TableColumn fx:id="colCod" prefWidth="92.0" sortable="false" style="-fx-alignment: CENTER;" text="COD" />
-            <TableColumn fx:id="colProduct" prefWidth="77.0" sortable="false" style="-fx-alignment: CENTER;" text="PRODUCT" />
-            <TableColumn fx:id="colQuantity" prefWidth="100.0" style="-fx-alignment: CENTER;" text="QUANTITY" />
-            <TableColumn fx:id="colPrice" prefWidth="124.0" style="-fx-alignment: CENTER;" text="PRICE UNIT" />
-            <TableColumn fx:id="colTotal" prefWidth="103.0" style="-fx-alignment: CENTER;" text="TOTAL" />
+            <TableColumn fx:id="colNro" prefWidth="39.0" sortable="false" style="-fx-alignment: CENTER;" text="No." />
+            <TableColumn fx:id="colCod" prefWidth="79.0" sortable="false" style="-fx-alignment: CENTER;" text="ID" />
+            <TableColumn fx:id="colProduct" prefWidth="122.0" sortable="false" style="-fx-alignment: CENTER;" text="PRODUCTO" />
+            <TableColumn fx:id="colQuantity" prefWidth="96.0" style="-fx-alignment: CENTER;" text="CANTIDAD" />
+            <TableColumn fx:id="colPrice" prefWidth="146.0" style="-fx-alignment: CENTER;" text="PRECIO UNITARIO" />
+            <TableColumn fx:id="colTotal" prefWidth="85.0" style="-fx-alignment: CENTER;" text="TOTAL" />
          </columns>
       </TableView>
       <Separator layoutX="-4.0" layoutY="551.0" prefHeight="2.0" prefWidth="590.0" />
-      <Button layoutX="53.0" layoutY="561.0" mnemonicParsing="false" onAction="#cancel" prefHeight="25.0" prefWidth="102.0" text="CANCEL" />
-      <Button layoutX="192.0" layoutY="561.0" mnemonicParsing="false" onAction="#generateSale" text="GENERATE SALE" />
-      <TextField fx:id="total" editable="false" layoutX="472.0" layoutY="561.0" prefWidth="88.0" />
-      <Label layoutX="21.0" layoutY="170.0" text="DNI CUSTOMER:" wrapText="true" />
-      <Label layoutX="21.0" layoutY="204.0" text="COD PROD:" wrapText="true" />
-      <Label layoutX="22.0" layoutY="238.0" text="PRICE:" wrapText="true" />
-      <Label layoutX="22.0" layoutY="274.0" text="QUANTITY:" wrapText="true" />
-      <Label layoutX="347.0" layoutY="170.0" text="CUSTOMER:" wrapText="true" />
-      <Label layoutX="347.0" layoutY="204.0" text="PRODUCT:" wrapText="true" />
-      <Label layoutX="347.0" layoutY="238.0" text="STOCK:" wrapText="true" />
-      <Label layoutX="347.0" layoutY="273.0" text="SELLER:" wrapText="true" />
-      <Label layoutX="397.0" layoutY="565.0" text="TOTAL SALE" wrapText="true" />
+      <Button layoutX="474.0" layoutY="561.0" mnemonicParsing="false" onAction="#cancel" prefHeight="25.0" prefWidth="102.0" text="CANCELAR" />
+      <Button layoutX="337.0" layoutY="561.0" mnemonicParsing="false" onAction="#generateSale" text="GENERAR VENTA" />
+      <TextField fx:id="total" editable="false" layoutX="117.0" layoutY="562.0" prefWidth="88.0" />
+       <Label layoutX="15.0" layoutY="170.0" text="ID CLIENTE:" wrapText="true" />
+       <Label layoutX="15.0" layoutY="204.0" text="ID PRODUCTO:" wrapText="true" />
+       <Label layoutX="15.0" layoutY="238.0" text="PRECIO:" wrapText="true" />
+       <Label layoutX="15.0" layoutY="274.0" text="CANTIDAD:" wrapText="true" />
+       <Label layoutX="347.0" layoutY="170.0" text="CLIENTE:" wrapText="true" />
+       <Label layoutX="347.0" layoutY="204.0" text="PRODUCTO:" wrapText="true" />
+       <Label layoutX="347.0" layoutY="238.0" text="INVENTARIO:" wrapText="true" />
+       <Label layoutX="347.0" layoutY="273.0" text="VENDEDOR:" wrapText="true" />
+      <Label layoutX="26.0" layoutY="565.0" text="VENTA TOTAL" wrapText="true" />
       <TextField fx:id="date" editable="false" layoutX="251.0" layoutY="270.0" prefHeight="25.0" prefWidth="80.0" />
+      <ComboBox fx:id="cbDiscount" layoutX="148.0" layoutY="522.0" prefHeight="24.0" prefWidth="137.0" />
+      <Label layoutX="21.0" layoutY="515.0" prefHeight="39.0" prefWidth="126.0" text="Tipo de Descuento" />
+      <Label layoutX="434.0" layoutY="522.0" prefHeight="24.0" prefWidth="61.0" text="Subtotal" />
+      <TextField fx:id="percentageDiscount" editable="false" layoutX="290.0" layoutY="522.0" prefHeight="24.0" prefWidth="53.0" />
+      <TextField fx:id="totalDiscount" editable="false" layoutX="495.0" layoutY="522.0" prefHeight="24.0" prefWidth="78.0" />
    </AnchorPane>
 </AnchorPane>

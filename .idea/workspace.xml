@@ -4,18 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5d68daa5-a641-41ea-b0ee-75849b91ef2e" name="Changes" comment="refactor: delete comments">
+    <list default="true" id="5d68daa5-a641-41ea-b0ee-75849b91ef2e" name="Changes" comment="feat: ajustar diseño y elementos de la UI en ManagementView.fxml">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/CustomerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/CustomerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/GenerateSaleController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/GenerateSaleController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/SellerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/SellerController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/model/CustomerDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/model/CustomerDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/model/ProductDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/model/ProductDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/org/borghisales/salessysten/Views/MainView.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/borghisales/salessysten/Views/MainView.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/reports/sales_report.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/reports/sales_report.pdf" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,10 +19,16 @@
         <option value="Record" />
         <option value="FxmlFile" />
         <option value="Class" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="ValeriaMoo_Branch" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -43,8 +39,8 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Borghii/Sales-System.git&quot;,
-    &quot;accountId&quot;: &quot;2e699beb-8c26-4f6a-b608-82f45b0371d8&quot;
+    &quot;url&quot;: &quot;https://github.com/ValeriaMooUc/Sales-System-Java-MySQL.git&quot;,
+    &quot;accountId&quot;: &quot;3dd89432-9538-4539-ab6c-a9f98c1bc62a&quot;
   }
 }</component>
   <component name="MavenImportPreferences">
@@ -55,41 +51,62 @@
     </option>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="2cCZRvBslVSr90pLulz8ETinDKS" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Application.MainController.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/tomas/Desktop/Sales-System/src/main/resources/images",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "MavenSettings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MainController.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Moo__Osorno&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tomas/Desktop/Sales-System/src/main/resources/images&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
+  &lt;component name=&quot;PropertiesComponent&quot;&gt;&lt;![CDATA[{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MainController.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Moo__Osorno&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/tomas/Desktop/Sales-System/src/main/resources/images&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\tomas\Desktop\Sales-System\src\main\resources\images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/model" />
       <recent name="C:\Users\tomas\Desktop\Sales-System" />
       <recent name="C:\Users\tomas\Desktop\Sales-System\src\main\resources\images" />
       <recent name="C:\Users\tomas\Desktop\Sales-System\src\main\resources\org\borghisales\salessysten\Views" />
@@ -133,8 +150,19 @@
       <list>
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.TimerTest" />
+        <item itemvalue="Application.TimerTest" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -144,110 +172,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1707617517378</updated>
-    </task>
-    <task id="LOCAL-00001" summary="create project">
-      <option name="closed" value="true" />
-      <created>1707617671752</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1707617671752</updated>
-    </task>
-    <task id="LOCAL-00002" summary="feature: add login">
-      <option name="closed" value="true" />
-      <created>1707622890390</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1707622890390</updated>
-    </task>
-    <task id="LOCAL-00003" summary="feature: add login">
-      <option name="closed" value="true" />
-      <created>1707622903283</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1707622903283</updated>
-    </task>
-    <task id="LOCAL-00004" summary="feature: add login">
-      <option name="closed" value="true" />
-      <created>1707772380456</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1707772380456</updated>
-    </task>
-    <task id="LOCAL-00005" summary="fea: add crud and classes">
-      <option name="closed" value="true" />
-      <created>1707789565050</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1707789565050</updated>
-    </task>
-    <task id="LOCAL-00006" summary="fea: add combobox">
-      <option name="closed" value="true" />
-      <created>1707875046431</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1707875046431</updated>
-    </task>
-    <task id="LOCAL-00007" summary="fea: add create seller">
-      <option name="closed" value="true" />
-      <created>1707879323797</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1707879323797</updated>
-    </task>
-    <task id="LOCAL-00008" summary="fea: add update seller">
-      <option name="closed" value="true" />
-      <created>1708049890773</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1708049890773</updated>
-    </task>
-    <task id="LOCAL-00009" summary="fea: delete seller">
-      <option name="closed" value="true" />
-      <created>1708136121976</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1708136121977</updated>
-    </task>
-    <task id="LOCAL-00010" summary="fea: add table">
-      <option name="closed" value="true" />
-      <created>1708137592864</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1708137592864</updated>
-    </task>
-    <task id="LOCAL-00011" summary="fea: add show table">
-      <option name="closed" value="true" />
-      <created>1708375479370</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1708375479370</updated>
-    </task>
-    <task id="LOCAL-00012" summary="fea: add DAO products">
-      <option name="closed" value="true" />
-      <created>1708890716950</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1708890716950</updated>
-    </task>
-    <task id="LOCAL-00013" summary="fea: add DAO products">
-      <option name="closed" value="true" />
-      <created>1708890865984</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1708890865984</updated>
+      <workItem from="1765253722122" duration="542000" />
     </task>
     <task id="LOCAL-00014" summary="fea: add FML CustomerView.fxml">
       <option name="closed" value="true" />
@@ -441,8 +366,211 @@
       <option name="project" value="LOCAL" />
       <updated>1713959368643</updated>
     </task>
-    <option name="localTasksCounter" value="38" />
+    <task id="LOCAL-00038" summary="cambio de contraseña">
+      <option name="closed" value="true" />
+      <created>1765070607943</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1765070607943</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Fix: Implementación y corrección del manejo del descuento y solución al error al abrir ReportsView">
+      <option name="closed" value="true" />
+      <created>1765070934728</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1765070934728</updated>
+    </task>
+    <task id="LOCAL-00040" summary="Feat: Agregado nuevo atributo a Seller y actualizadas la vista, constructor y base de datos.">
+      <option name="closed" value="true" />
+      <created>1765071082184</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1765071082184</updated>
+    </task>
+    <task id="LOCAL-00041" summary="Cambios generales">
+      <option name="closed" value="true" />
+      <created>1765071098518</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1765071098518</updated>
+    </task>
+    <task id="LOCAL-00042" summary="Feat: Implementación de ENUM Discount y adaptación del código para utilizarlo correctamente.">
+      <option name="closed" value="true" />
+      <created>1765071147130</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1765071147130</updated>
+    </task>
+    <task id="LOCAL-00043" summary="feat: traducción del controlador GenerateSaleController de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765072790693</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1765072790693</updated>
+    </task>
+    <task id="LOCAL-00044" summary="feat: traducción del controlador MainController de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765072837752</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1765072837752</updated>
+    </task>
+    <task id="LOCAL-00045" summary="feat: traducción del controlador ManagementController de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765073120782</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1765073120782</updated>
+    </task>
+    <task id="LOCAL-00046" summary="feat: traducción del controlador ManagementController de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765073262134</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1765073262134</updated>
+    </task>
+    <task id="LOCAL-00047" summary="feat: traducción del controlador CustomerDAO de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765073698307</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1765073698307</updated>
+    </task>
+    <task id="LOCAL-00048" summary="feat: traducción del DAO DBConnection de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765074142191</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1765074142191</updated>
+    </task>
+    <task id="LOCAL-00049" summary="feat: traducción del DAO SalesDAO de inglés a español">
+      <option name="closed" value="true" />
+      <created>1765075070643</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1765075070643</updated>
+    </task>
+    <task id="LOCAL-00050" summary="feat: ajustar diseño y elementos de la UI en MainView.fxml">
+      <option name="closed" value="true" />
+      <created>1765075319224</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1765075319225</updated>
+    </task>
+    <task id="LOCAL-00051" summary="feat: ajustar diseño y elementos de la UI en CustomerView.fxml">
+      <option name="closed" value="true" />
+      <created>1765077332988</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1765077332988</updated>
+    </task>
+    <task id="LOCAL-00052" summary="feat: ajustar diseño y elementos de la UI en GenerateSaleView.fxml">
+      <option name="closed" value="true" />
+      <created>1765078110616</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1765078110616</updated>
+    </task>
+    <task id="LOCAL-00053" summary="feat: ajustar diseño y elementos de la UI en ManagementView.fxml">
+      <option name="closed" value="true" />
+      <created>1765078297221</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1765078297221</updated>
+    </task>
+    <task id="LOCAL-00054" summary="feat: ajustar diseño y elementos de la UI en ManagementView.fxml">
+      <option name="closed" value="true" />
+      <created>1765087282409</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1765087282409</updated>
+    </task>
+    <task id="LOCAL-00055" summary="merge">
+      <option name="closed" value="true" />
+      <created>1765125196465</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1765125196466</updated>
+    </task>
+    <task id="LOCAL-00056" summary="Inicio Documentación README.md">
+      <option name="closed" value="true" />
+      <created>1765241472820</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1765241472820</updated>
+    </task>
+    <task id="LOCAL-00057" summary=" Documentación Errores README.md">
+      <option name="closed" value="true" />
+      <created>1765241599156</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1765241599156</updated>
+    </task>
+    <task id="LOCAL-00058" summary="Documentación Implementaciones">
+      <option name="closed" value="true" />
+      <created>1765245051091</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1765245051091</updated>
+    </task>
+    <task id="LOCAL-00059" summary="Documentación Implementaciones">
+      <option name="closed" value="true" />
+      <created>1765245133945</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1765245133945</updated>
+    </task>
+    <task id="LOCAL-00060" summary="Documentación Implementaciones">
+      <option name="closed" value="true" />
+      <created>1765245257399</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1765245257399</updated>
+    </task>
+    <task id="LOCAL-00061" summary="Documentación Implementaciones">
+      <option name="closed" value="true" />
+      <created>1765245340560</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1765245340560</updated>
+    </task>
+    <task id="LOCAL-00062" summary="Documentación Implementaciones">
+      <option name="closed" value="true" />
+      <created>1765245368449</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1765245368449</updated>
+    </task>
+    <option name="localTasksCounter" value="63" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -456,31 +584,65 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="fea: delete seller" />
-    <MESSAGE value="fea: add table" />
-    <MESSAGE value="fea: add show table" />
-    <MESSAGE value="fea: add DAO products" />
-    <MESSAGE value="fea: add FML CustomerView.fxml" />
-    <MESSAGE value="fea: add CRUD Customers" />
-    <MESSAGE value="feat: add GenerateSale.viw and modify access modifiers" />
-    <MESSAGE value="feat: search Customer" />
-    <MESSAGE value="feat: add screen add customer" />
-    <MESSAGE value="feat: add search customer" />
-    <MESSAGE value="feat: add search product" />
-    <MESSAGE value="perf: improve screen switching time" />
-    <MESSAGE value="feat: generate Sale and SaleDetails" />
-    <MESSAGE value="fix: format serial and total sale" />
-    <MESSAGE value="feat: subtract stock" />
-    <MESSAGE value="add: report view" />
-    <MESSAGE value="feat: filter reports" />
-    <MESSAGE value="feat: export reports &#10;add: statistic pie char products" />
-    <MESSAGE value="add: statistic line chart products" />
     <MESSAGE value="add: sales details in reports" />
     <MESSAGE value="refactor: CustomerController, ProductController, SellerController" />
     <MESSAGE value="in progress: cache statistics line chart" />
     <MESSAGE value="fix: finish optimization linechart" />
     <MESSAGE value="refactor: cleaning code" />
     <MESSAGE value="refactor: delete comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor: delete comments" />
+    <MESSAGE value="cambio de contraseña" />
+    <MESSAGE value="Fix: Implementación y corrección del manejo del descuento y solución al error al abrir ReportsView" />
+    <MESSAGE value="Feat: Agregado nuevo atributo a Seller y actualizadas la vista, constructor y base de datos." />
+    <MESSAGE value="Cambios generales" />
+    <MESSAGE value="Feat: Implementación de ENUM Discount y adaptación del código para utilizarlo correctamente." />
+    <MESSAGE value="feat: traducción del controlador GenerateSaleController de inglés a español" />
+    <MESSAGE value="feat: traducción del controlador MainController de inglés a español" />
+    <MESSAGE value="feat: traducción del controlador ManagementController de inglés a español" />
+    <MESSAGE value="feat: traducción del controlador CustomerDAO de inglés a español" />
+    <MESSAGE value="feat: traducción del DAO DBConnection de inglés a español" />
+    <MESSAGE value="feat: traducción del DAO SalesDAO de inglés a español" />
+    <MESSAGE value="feat: ajustar diseño y elementos de la UI en MainView.fxml" />
+    <MESSAGE value="feat: ajustar diseño y elementos de la UI en CustomerView.fxml" />
+    <MESSAGE value="feat: ajustar diseño y elementos de la UI en GenerateSaleView.fxml" />
+    <MESSAGE value="feat: ajustar diseño y elementos de la UI en ManagementView.fxml" />
+    <MESSAGE value="merge" />
+    <MESSAGE value="Inicio Documentación README.md" />
+    <MESSAGE value=" Documentación Errores README.md" />
+    <MESSAGE value="Documentación Implementaciones" />
+    <option name="LAST_COMMIT_MESSAGE" value="Documentación Implementaciones" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java</url>
+          <line>257</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java</url>
+          <line>283</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java</url>
+          <line>158</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java</url>
+          <line>175</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/borghisales/salessysten/controllers/ReportsController.java</url>
+          <line>172</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

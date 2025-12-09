@@ -28,6 +28,7 @@ CREATE TABLE `customer` (
   `name` varchar(20) NOT NULL,
   `address` varchar(30) DEFAULT NULL,
   `state` enum('ACTIVE','DISACTIVE') DEFAULT 'ACTIVE',
+  `number` varchar(15) DEFAULT NULL, --Crea la columna number en la base de datos
   PRIMARY KEY (`idCustomer`),
   UNIQUE KEY `dni_UNIQUE` (`dni`)
 ) ENGINE=InnoDB AUTO_INCREMENT=60 DEFAULT CHARSET=utf8mb3;
@@ -56,6 +57,7 @@ CREATE TABLE `product` (
   `price` double NOT NULL,
   `stock` int NOT NULL,
   `state` enum('ACTIVE','DISACTIVE') DEFAULT 'ACTIVE',
+  `distributor` varchar(50) default NULL, --Crea la columna distributor en la base de datos
   PRIMARY KEY (`idProduct`),
   UNIQUE KEY `uk_name` (`name`)
 ) ENGINE=InnoDB AUTO_INCREMENT=36 DEFAULT CHARSET=utf8mb3;
@@ -86,6 +88,7 @@ CREATE TABLE `sales` (
   `saleDate` date NOT NULL,
   `amount` double NOT NULL,
   `state` enum('ACTIVE','DISACTIVE') DEFAULT 'ACTIVE',
+  `discount` varchar(20) DEFAULT 'NONE', --Agrega la columna discount
   PRIMARY KEY (`idSales`),
   KEY `idCustomer` (`idCustomer`),
   KEY `sales_ibfk_2` (`idSeller`),
